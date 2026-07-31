@@ -1,0 +1,744 @@
+/* ==========================================
+   GENERAL
+========================================== */
+
+[data-testid="stMainMenu"],
+[data-testid="stAppDeployButton"],
+footer {
+    visibility: hidden;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    padding-top: 2rem;
+}
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #0F172A 0%,
+        #111827 50%,
+        #1E293B 100%
+    );
+    color: white;
+}
+
+/* ==========================================
+   TITLES
+========================================== */
+
+h1 {
+
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #FFFFFF,
+        #60A5FA,
+        #A855F7
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        0 0 12px rgba(96,165,250,.30),
+        0 0 25px rgba(168,85,247,.20);
+}
+
+h2,h3,h4,h5,h6{
+
+    color:white;
+    font-weight:700;
+
+}
+
+p{
+
+    color:#CBD5E1;
+    font-size:16px;
+
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+section[data-testid="stSidebar"]{
+
+    background:#111827;
+    border-right:1px solid rgba(255,255,255,.08);
+
+}
+
+/* ==========================================
+   SIDEBAR COLLAPSE / EXPAND ARROW
+========================================== */
+
+[data-testid="stExpandSidebarButton"],
+[data-testid="stSidebarCollapseButton"] {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stExpandSidebarButton"] svg,
+[data-testid="stSidebarCollapseButton"] svg {
+    fill: #FFFFFF !important;
+    color: #FFFFFF !important;
+}
+
+[data-testid="stExpandSidebarButton"] svg path,
+[data-testid="stSidebarCollapseButton"] svg path {
+    fill: #FFFFFF !important;
+}
+
+[data-testid="stExpandSidebarButton"]:hover,
+[data-testid="stSidebarCollapseButton"]:hover {
+    background: rgba(255,255,255,.10) !important;
+}
+
+.logo-row{
+
+    display:flex;
+    align-items:center;
+    gap:18px;
+
+    margin-top:20px;
+    margin-bottom:28px;
+
+}
+
+/* ==========================================
+   GLASS HEXAGON
+========================================== */
+
+.logo-hex{
+
+    width:60px;
+    height:60px;
+
+    clip-path:polygon(
+        25% 6.7%,
+        75% 6.7%,
+        100% 50%,
+        75% 93.3%,
+        25% 93.3%,
+        0% 50%
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.28),
+            rgba(255,255,255,.08)
+        );
+
+    border:1px solid rgba(255,255,255,.18);
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:
+        0 8px 25px rgba(59,130,246,.30);
+
+    transition:.35s ease;
+}
+
+.logo-hex:hover{
+
+    transform:translateY(-3px) scale(1.05);
+
+    box-shadow:
+        0 12px 35px rgba(59,130,246,.45);
+
+}
+
+/* SS */
+
+.logo-hex span{
+
+    font-size:19px;
+    font-weight:800;
+    letter-spacing:2px;
+
+    color:white;
+
+    text-shadow:
+        0 0 10px rgba(255,255,255,.60);
+
+}
+
+/* ==========================================
+   BRAND NAME
+========================================== */
+
+.logo{
+
+    font-size:34px;
+    font-weight:800;
+
+    background:linear-gradient(
+        90deg,
+        #FFFFFF,
+        #60A5FA,
+        #A855F7
+    );
+
+    background-clip:text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.subtitle{
+
+    color:#94A3B8;
+    font-size:14px;
+    margin-top:3px;
+
+}
+
+/* ==========================================
+   NAVIGATION
+========================================== */
+
+div[role="radiogroup"] label{
+
+    background:transparent;
+
+    border-radius:14px;
+
+    padding:14px;
+
+    margin-bottom:8px;
+
+    transition:.30s;
+
+}
+
+div[role="radiogroup"] label:hover{
+
+    background:#1E293B;
+
+    transform:translateX(6px);
+
+    box-shadow:
+        0 0 18px rgba(59,130,246,.18);
+
+}
+
+div[role="radiogroup"] p{
+
+    color:white !important;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    letter-spacing:.4px;
+
+}
+
+/* ==========================================
+   TEXT
+========================================== */
+
+label{
+
+    color:white !important;
+
+}
+
+span{
+
+    color:white;
+
+}
+
+div{
+
+    color:white;
+
+}
+
+/* ==========================================
+CARDS
+========================================== */
+
+.card{
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.10),
+        rgba(255,255,255,.03)
+    );
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(14px);
+
+    border-radius:22px;
+
+    padding:22px;
+
+    min-height:150px;
+
+    transition:.35s;
+
+    box-shadow:
+        0 8px 24px rgba(0,0,0,.25);
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border:1px solid rgba(96,165,250,.40);
+
+    box-shadow:
+        0 18px 40px rgba(59,130,246,.25);
+
+}
+
+.card-title{
+
+    font-size:18px;
+
+    color:#94A3B8;
+
+    margin-bottom:18px;
+
+}
+
+.card-value{
+
+    font-size:42px;
+
+    font-weight:800;
+
+    color:white;
+
+}
+
+.card-change{
+
+    margin-top:18px;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+/* ==========================================
+SECTION TITLE
+========================================== */
+
+.section-header{
+
+    margin-top:15px;
+    margin-bottom:20px;
+
+}
+
+.section-title{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.section-subtitle{
+
+    color:#94A3B8;
+
+    margin-top:4px;
+
+}
+
+/* ==========================================
+GLASS PANEL
+========================================== */
+
+.glass-panel{
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.08),
+        rgba(255,255,255,.03)
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:22px;
+
+    min-height:300px;
+
+    backdrop-filter:blur(18px);
+
+    transition:.35s;
+
+}
+
+.glass-panel:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 20px 40px rgba(59,130,246,.18);
+
+}
+
+.glass-title{
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.glass-body{
+
+    color:#CBD5E1;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+FAKE CHART
+========================================== */
+
+.chart-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:flex-end;
+
+    height:250px;
+
+}
+
+.fake-chart{
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:18px;
+
+    width:100%;
+
+    height:220px;
+
+}
+
+.bar{
+
+    flex:1;
+
+    border-radius:12px 12px 0 0;
+
+    background:linear-gradient(
+        180deg,
+        #60A5FA,
+        #3B82F6
+    );
+
+    animation:grow .8s ease;
+
+}
+
+.h1{height:60px;}
+.h2{height:120px;}
+.h3{height:90px;}
+.h4{height:170px;}
+.h5{height:140px;}
+.h6{height:190px;}
+.h7{height:150px;}
+
+@keyframes grow{
+
+from{
+
+height:0;
+
+}
+
+}
+
+/* ==========================================
+   BUTTONS
+   Streamlit renders every button (st.button,
+   st.form_submit_button, etc.) with
+   data-testid="stBaseButton-{kind}" where kind
+   is primary / secondary / tertiary. All of our
+   forms use the default (secondary) kind.
+========================================== */
+
+[data-testid^="stBaseButton-"]{
+
+    background:linear-gradient(
+        135deg,
+        #3B82F6,
+        #8B5CF6
+    ) !important;
+
+    color:#FFFFFF !important;
+    border:none !important;
+    border-radius:12px !important;
+    padding:10px 20px !important;
+    font-weight:700;
+    letter-spacing:.3px;
+    transition:.25s;
+    box-shadow:0 6px 18px rgba(59,130,246,.25);
+
+}
+
+[data-testid^="stBaseButton-"] p,
+[data-testid^="stBaseButton-"] div{
+
+    color:#FFFFFF !important;
+
+}
+
+[data-testid^="stBaseButton-"]:hover{
+
+    transform:translateY(-2px);
+    box-shadow:0 10px 26px rgba(59,130,246,.40);
+    color:#FFFFFF !important;
+
+}
+
+[data-testid^="stBaseButton-"]:focus,
+[data-testid^="stBaseButton-"]:focus:not(:active),
+[data-testid^="stBaseButton-"]:active{
+
+    color:#FFFFFF !important;
+    background:linear-gradient(135deg,#3B82F6,#8B5CF6) !important;
+    box-shadow:0 0 0 2px rgba(96,165,250,.5);
+
+}
+
+/* Streamlit briefly disables a button while the script reruns
+   after a click. Without this, the browser falls back to a
+   default grey/black disabled style that clashes badly with
+   the dark theme. */
+[data-testid^="stBaseButton-"]:disabled,
+[data-testid^="stBaseButton-"][disabled]{
+
+    background:linear-gradient(
+        135deg,
+        rgba(59,130,246,.55),
+        rgba(139,92,246,.55)
+    ) !important;
+
+    color:rgba(255,255,255,.85) !important;
+    opacity:1 !important;
+    cursor:default;
+
+}
+
+[data-testid^="stBaseButton-"]:disabled p,
+[data-testid^="stBaseButton-"][disabled] p{
+
+    color:rgba(255,255,255,.85) !important;
+
+}
+
+/* Tertiary buttons (used sparingly) get a quieter, outlined look */
+[data-testid="stBaseButton-tertiary"]{
+
+    background:rgba(255,255,255,.06) !important;
+    border:1px solid rgba(255,255,255,.14) !important;
+    box-shadow:none !important;
+
+}
+
+/* ==========================================
+   INPUTS / SELECTS
+========================================== */
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stTextArea textarea{
+
+    background:rgba(255,255,255,.05) !important;
+    border:1px solid rgba(255,255,255,.12) !important;
+    border-radius:12px !important;
+    color:white !important;
+
+}
+
+.stSelectbox div[data-baseweb="select"] > div{
+
+    background:rgba(255,255,255,.05) !important;
+    border:1px solid rgba(255,255,255,.12) !important;
+    border-radius:12px !important;
+    color:white !important;
+
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stDateInput input:focus{
+
+    border:1px solid rgba(96,165,250,.55) !important;
+    box-shadow:0 0 0 2px rgba(96,165,250,.18) !important;
+
+}
+
+/* ==========================================
+   FORM CONTAINER
+========================================== */
+
+div[data-testid="stForm"]{
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.06),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.10);
+    border-radius:20px;
+    padding:26px;
+    backdrop-filter:blur(14px);
+
+}
+
+/* ==========================================
+   TABS
+========================================== */
+
+.stTabs [data-baseweb="tab-list"]{
+
+    gap:6px;
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.stTabs [data-baseweb="tab"]{
+
+    background:transparent;
+    border-radius:12px 12px 0 0;
+    color:#94A3B8;
+    font-weight:600;
+    padding:10px 18px;
+
+}
+
+.stTabs [aria-selected="true"]{
+
+    background:rgba(96,165,250,.12) !important;
+    color:white !important;
+
+}
+
+/* ==========================================
+   EXPANDER
+========================================== */
+
+div[data-testid="stExpander"]{
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.06),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px solid rgba(255,255,255,.10);
+    border-radius:16px;
+
+}
+
+/* ==========================================
+   ALERTS / EMPTY STATES
+========================================== */
+
+.empty-state{
+
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.06),
+        rgba(255,255,255,.02)
+    );
+
+    border:1px dashed rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:50px 30px;
+    text-align:center;
+    color:#94A3B8;
+
+}
+
+.empty-state .icon{
+
+    font-size:42px;
+    margin-bottom:14px;
+
+}
+
+.empty-state .title{
+
+    font-size:20px;
+    font-weight:700;
+    color:white;
+    margin-bottom:6px;
+
+}
+
+/* ==========================================
+   BADGES
+========================================== */
+
+.badge{
+
+    display:inline-block;
+    padding:4px 12px;
+    border-radius:999px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.3px;
+
+}
+
+.badge-green{ background:rgba(34,197,94,.15); color:#22C55E; }
+.badge-red{ background:rgba(239,68,68,.15); color:#EF4444; }
+.badge-amber{ background:rgba(245,158,11,.15); color:#F59E0B; }
+.badge-gray{ background:rgba(148,163,184,.15); color:#94A3B8; }
+
+/* ==========================================
+   TOGGLE (radio as pills) for view switch
+========================================== */
+
+div[role="radiogroup"][aria-label=""] label{
+
+    background:transparent;
+
+}
